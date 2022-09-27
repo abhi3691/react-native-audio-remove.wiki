@@ -1,4 +1,4 @@
-# react-native-audio-remove
+````# react-native-audio-remove
 
 (Android Only)
 
@@ -182,7 +182,7 @@ However, if you get some profit from this or just want to encourage me to contin
 * Starring and sharing the projects you like 🚀
 * If you're feeling especially charitable, please follow [abhi3691](https://github.com/abhi3691) on GitHub.
 
-<iframe src="https://github.com/sponsors/abhi3691/card" title="Sponsor abhi3691" height="225" width="600" style="border: 0;"></iframe>
+![](https://github.com/sponsors/abhi3691/card)
 
   Thanks! ❤️
   <br/>
