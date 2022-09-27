@@ -182,7 +182,9 @@ However, if you get some profit from this or just want to encourage me to contin
 * Starring and sharing the projects you like 🚀
 * If you're feeling especially charitable, please follow [abhi3691](https://github.com/abhi3691) on GitHub.
 
-![](https://github.com/sponsors/abhi3691/card)
+<div>
+<iframe src="https://github.com/sponsors/abhi3691/card" title="Sponsor abhi3691" height="225" width="600" style="border: 0;"></iframe>
+</div
 
   Thanks! ❤️
   <br/>
